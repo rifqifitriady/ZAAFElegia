@@ -20,7 +20,7 @@ fancy-regex = "0.20"
 indexmap = { version = "2.14", features = ["serde"] }
 ipnet = "2.12"
 regex = "1.13"
-saphyr = "0.3"
+saphyr = "0.4"
 serde = { version = "1.0", features = ["derive"] }
 serde-saphyr = "2.1"
 serde_json = { version = "1.0", features = ["preserve_order"] }
